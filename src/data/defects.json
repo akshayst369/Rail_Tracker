@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DEF-001",
+    "date": "2023-10-15T08:45:00Z",
+    "type": "Crack",
+    "severity": "Critical",
+    "status": "Open",
+    "location": "KM 14.5",
+    "route": "North Line - Section A",
+    "description": "Deep transverse crack observed on left rail.",
+    "inspector": "John Doe",
+    "coordinates": [51.505, -0.09]
+  },
+  {
+    "id": "DEF-002",
+    "date": "2023-10-15T10:10:00Z",
+    "type": "Missing Fastener",
+    "severity": "Low",
+    "status": "Resolved",
+    "location": "KM 16.2",
+    "route": "North Line - Section A",
+    "description": "Two consecutive fasteners missing.",
+    "inspector": "John Doe",
+    "coordinates": [51.506, -0.092]
+  },
+  {
+    "id": "DEF-003",
+    "date": "2023-10-16T09:30:00Z",
+    "type": "Wear",
+    "severity": "Medium",
+    "status": "In Progress",
+    "location": "KM 22.1",
+    "route": "East Line - Section B",
+    "description": "Excessive gauge corner wear.",
+    "inspector": "Jane Smith",
+    "coordinates": [51.51, -0.1]
+  },
+  {
+    "id": "DEF-004",
+    "date": "2023-10-16T11:05:00Z",
+    "type": "Vegetation",
+    "severity": "Low",
+    "status": "Open",
+    "location": "KM 25.4",
+    "route": "East Line - Section B",
+    "description": "Overgrown vegetation obstructing signals.",
+    "inspector": "Jane Smith",
+    "coordinates": [51.512, -0.098]
+  },
+  {
+    "id": "DEF-005",
+    "date": "2023-10-19T12:00:00Z",
+    "type": "Geometry",
+    "severity": "High",
+    "status": "Open",
+    "location": "KM 5.8",
+    "route": "Central Line - Section E",
+    "description": "Severe track misalignment.",
+    "inspector": "David Brown",
+    "coordinates": [51.515, -0.085]
+  }
+]

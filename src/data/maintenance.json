@@ -1,0 +1,26 @@
+[
+  {
+    "id": "MNT-001",
+    "defectId": "DEF-001",
+    "scheduledDate": "2023-10-20T00:00:00Z",
+    "team": "Team Alpha",
+    "status": "Pending",
+    "priority": "High"
+  },
+  {
+    "id": "MNT-002",
+    "defectId": "DEF-003",
+    "scheduledDate": "2023-10-22T00:00:00Z",
+    "team": "Team Beta",
+    "status": "Scheduled",
+    "priority": "Medium"
+  },
+  {
+    "id": "MNT-003",
+    "defectId": "DEF-005",
+    "scheduledDate": "2023-10-21T00:00:00Z",
+    "team": "Team Gamma",
+    "status": "In Progress",
+    "priority": "High"
+  }
+]
