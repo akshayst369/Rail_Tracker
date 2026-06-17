@@ -2,7 +2,15 @@ import React from 'react';
 import StatusBadge from './StatusBadge';
 import { Eye, Edit, Trash2 } from 'lucide-react';
 
-export default function DefectTable({ defects }) {
+export default function DefectTable({ defects, onView }) {
+  if (!defects || defects.length === 0) {
+    return (
+      <div className="p-8 text-center text-gray-500 dark:text-gray-400">
+        No defects found matching the current criteria.
+      </div>
+    );
+  }
+
   return (
     <div className="overflow-x-auto">
       <table className="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
@@ -34,9 +42,19 @@ export default function DefectTable({ defects }) {
               </td>
               <td className="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
                 <div className="flex items-center justify-end space-x-2">
-                  <button className="text-gray-400 hover:text-primary-500"><Eye className="h-4 w-4" /></button>
-                  <button className="text-gray-400 hover:text-blue-500"><Edit className="h-4 w-4" /></button>
-                  <button className="text-gray-400 hover:text-red-500"><Trash2 className="h-4 w-4" /></button>
+                  <button 
+                    onClick={() => onView && onView(defect)}
+                    className="text-gray-400 hover:text-primary-500 transition-colors"
+                    title="View Details"
+                  >
+                    <Eye className="h-4 w-4" />
+                  </button>
+                  <button className="text-gray-400 hover:text-blue-500 transition-colors" title="Edit">
+                    <Edit className="h-4 w-4" />
+                  </button>
+                  <button className="text-gray-400 hover:text-red-500 transition-colors" title="Delete">
+                    <Trash2 className="h-4 w-4" />
+                  </button>
                 </div>
               </td>
             </tr>

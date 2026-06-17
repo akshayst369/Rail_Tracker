@@ -1,62 +1,652 @@
 [
   {
-    "id": "DEF-001",
-    "date": "2023-10-15T08:45:00Z",
+    "id": "DEF-2025",
+    "date": "2026-06-15",
+    "type": "Vegetation",
+    "severity": "Critical",
+    "location": "KM 158 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.44204868876629,
+      0.03216328785815509
+    ]
+  },
+  {
+    "id": "DEF-2047",
+    "date": "2026-06-10",
     "type": "Crack",
     "severity": "Critical",
-    "status": "Open",
-    "location": "KM 14.5",
-    "route": "North Line - Section A",
-    "description": "Deep transverse crack observed on left rail.",
-    "inspector": "John Doe",
-    "coordinates": [51.505, -0.09]
-  },
-  {
-    "id": "DEF-002",
-    "date": "2023-10-15T10:10:00Z",
-    "type": "Missing Fastener",
-    "severity": "Low",
+    "location": "KM 242 - South Express",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
     "status": "Resolved",
-    "location": "KM 16.2",
-    "route": "North Line - Section A",
-    "description": "Two consecutive fasteners missing.",
-    "inspector": "John Doe",
-    "coordinates": [51.506, -0.092]
+    "coordinates": [
+      51.45923537878808,
+      0.054359568774954015
+    ]
   },
   {
-    "id": "DEF-003",
-    "date": "2023-10-16T09:30:00Z",
+    "id": "DEF-2037",
+    "date": "2026-06-09",
     "type": "Wear",
     "severity": "Medium",
-    "status": "In Progress",
-    "location": "KM 22.1",
-    "route": "East Line - Section B",
-    "description": "Excessive gauge corner wear.",
-    "inspector": "Jane Smith",
-    "coordinates": [51.51, -0.1]
+    "location": "KM 65 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.53115128250292,
+      -0.2617224741344615
+    ]
   },
   {
-    "id": "DEF-004",
-    "date": "2023-10-16T11:05:00Z",
+    "id": "DEF-2045",
+    "date": "2026-06-09",
+    "type": "Vegetation",
+    "severity": "Critical",
+    "location": "KM 10 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.449995770764914,
+      0.08083792148018071
+    ]
+  },
+  {
+    "id": "DEF-2017",
+    "date": "2026-06-05",
+    "type": "Fastener",
+    "severity": "High",
+    "location": "KM 205 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.44198546115344,
+      0.021711671684177036
+    ]
+  },
+  {
+    "id": "DEF-2002",
+    "date": "2026-06-04",
+    "type": "Crack",
+    "severity": "High",
+    "location": "KM 243 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.55545689532276,
+      -0.17812731360091583
+    ]
+  },
+  {
+    "id": "DEF-2005",
+    "date": "2026-06-02",
+    "type": "Wear",
+    "severity": "Low",
+    "location": "KM 101 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.47374349399677,
+      -0.052652156811808626
+    ]
+  },
+  {
+    "id": "DEF-2018",
+    "date": "2026-06-02",
+    "type": "Fastener",
+    "severity": "Critical",
+    "location": "KM 157 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.45099381874036,
+      0.09774707799095378
+    ]
+  },
+  {
+    "id": "DEF-2019",
+    "date": "2026-05-31",
+    "type": "Wear",
+    "severity": "Low",
+    "location": "KM 181 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.55590548132422,
+      0.04974846208503875
+    ]
+  },
+  {
+    "id": "DEF-2021",
+    "date": "2026-05-30",
+    "type": "Vegetation",
+    "severity": "Medium",
+    "location": "KM 90 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.55143292386511,
+      0.027501548869660608
+    ]
+  },
+  {
+    "id": "DEF-2033",
+    "date": "2026-05-30",
+    "type": "Crack",
+    "severity": "Low",
+    "location": "KM 135 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.44802656755535,
+      0.03874080364622867
+    ]
+  },
+  {
+    "id": "DEF-2039",
+    "date": "2026-05-30",
+    "type": "Geometry",
+    "severity": "Medium",
+    "location": "KM 91 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.53684238043403,
+      -0.026140409394141084
+    ]
+  },
+  {
+    "id": "DEF-2003",
+    "date": "2026-05-29",
+    "type": "Vegetation",
+    "severity": "Critical",
+    "location": "KM 134 - North Line",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.479464239716904,
+      -0.17282146916945365
+    ]
+  },
+  {
+    "id": "DEF-2049",
+    "date": "2026-05-28",
+    "type": "Wear",
+    "severity": "High",
+    "location": "KM 175 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.54272632321961,
+      -0.06685957759316163
+    ]
+  },
+  {
+    "id": "DEF-2010",
+    "date": "2026-05-22",
+    "type": "Geometry",
+    "severity": "Critical",
+    "location": "KM 220 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.40149269712503,
+      -0.1347661511473042
+    ]
+  },
+  {
+    "id": "DEF-2032",
+    "date": "2026-05-22",
+    "type": "Crack",
+    "severity": "Critical",
+    "location": "KM 37 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.49302920059656,
+      0.05581362646039606
+    ]
+  },
+  {
+    "id": "DEF-2001",
+    "date": "2026-05-21",
+    "type": "Geometry",
+    "severity": "Low",
+    "location": "KM 160 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.55649380944886,
+      -0.19043279924284756
+    ]
+  },
+  {
+    "id": "DEF-2007",
+    "date": "2026-05-20",
+    "type": "Geometry",
+    "severity": "Medium",
+    "location": "KM 83 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.48119098153924,
+      0.016440776246731403
+    ]
+  },
+  {
+    "id": "DEF-2024",
+    "date": "2026-05-20",
+    "type": "Signal Failure",
+    "severity": "Critical",
+    "location": "KM 130 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.5878241399541,
+      -0.2742961696837932
+    ]
+  },
+  {
+    "id": "DEF-2026",
+    "date": "2026-05-19",
+    "type": "Signal Failure",
+    "severity": "Critical",
+    "location": "KM 95 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.52676057178703,
+      -0.021147555329910417
+    ]
+  },
+  {
+    "id": "DEF-2031",
+    "date": "2026-05-17",
+    "type": "Geometry",
+    "severity": "Low",
+    "location": "KM 50 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.57007682792523,
+      0.08958181856977948
+    ]
+  },
+  {
+    "id": "DEF-2044",
+    "date": "2026-05-17",
+    "type": "Vegetation",
+    "severity": "Medium",
+    "location": "KM 226 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.42483329959706,
+      -0.28439602998667945
+    ]
+  },
+  {
+    "id": "DEF-2020",
+    "date": "2026-05-16",
+    "type": "Fastener",
+    "severity": "Low",
+    "location": "KM 142 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.46703761962543,
+      -0.26623819006240435
+    ]
+  },
+  {
+    "id": "DEF-2012",
+    "date": "2026-05-15",
+    "type": "Wear",
+    "severity": "High",
+    "location": "KM 236 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.404709209284434,
+      0.023503276693677633
+    ]
+  },
+  {
+    "id": "DEF-2028",
+    "date": "2026-05-15",
+    "type": "Geometry",
+    "severity": "Low",
+    "location": "KM 84 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.51139990188412,
+      -0.2974782437272708
+    ]
+  },
+  {
+    "id": "DEF-2040",
+    "date": "2026-05-15",
+    "type": "Wear",
+    "severity": "Low",
+    "location": "KM 168 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.529692238148264,
+      -0.08736750954076225
+    ]
+  },
+  {
+    "id": "DEF-2048",
+    "date": "2026-05-13",
+    "type": "Crack",
+    "severity": "Critical",
+    "location": "KM 209 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.44895940954286,
+      -0.16467398985630355
+    ]
+  },
+  {
+    "id": "DEF-2022",
+    "date": "2026-05-12",
+    "type": "Signal Failure",
+    "severity": "High",
+    "location": "KM 148 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.53011337886176,
+      -0.20627661157618193
+    ]
+  },
+  {
+    "id": "DEF-2038",
+    "date": "2026-05-11",
+    "type": "Crack",
+    "severity": "Critical",
+    "location": "KM 229 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.50133749131218,
+      0.023666069500723308
+    ]
+  },
+  {
+    "id": "DEF-2011",
+    "date": "2026-05-10",
+    "type": "Wear",
+    "severity": "High",
+    "location": "KM 94 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.5055863177396,
+      -0.031313582579188703
+    ]
+  },
+  {
+    "id": "DEF-2050",
+    "date": "2026-05-09",
+    "type": "Fastener",
+    "severity": "High",
+    "location": "KM 77 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.56479483514509,
+      0.026691159529741826
+    ]
+  },
+  {
+    "id": "DEF-2030",
+    "date": "2026-05-04",
+    "type": "Vegetation",
+    "severity": "High",
+    "location": "KM 191 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.4242445860478,
+      0.028560320184045584
+    ]
+  },
+  {
+    "id": "DEF-2004",
+    "date": "2026-05-01",
+    "type": "Wear",
+    "severity": "Medium",
+    "location": "KM 207 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.401317250504995,
+      -0.23990709589021364
+    ]
+  },
+  {
+    "id": "DEF-2029",
+    "date": "2026-04-29",
+    "type": "Crack",
+    "severity": "High",
+    "location": "KM 112 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.468595514075844,
+      -0.047460688092781644
+    ]
+  },
+  {
+    "id": "DEF-2041",
+    "date": "2026-04-28",
+    "type": "Wear",
+    "severity": "Low",
+    "location": "KM 73 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.513515788189096,
+      -0.1842121470622345
+    ]
+  },
+  {
+    "id": "DEF-2006",
+    "date": "2026-04-27",
+    "type": "Geometry",
+    "severity": "Critical",
+    "location": "KM 69 - South Express",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.555138227049326,
+      -0.243792214868236
+    ]
+  },
+  {
+    "id": "DEF-2009",
+    "date": "2026-04-27",
+    "type": "Wear",
+    "severity": "Critical",
+    "location": "KM 67 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.412096656781465,
+      -0.012872361328096715
+    ]
+  },
+  {
+    "id": "DEF-2043",
+    "date": "2026-04-27",
+    "type": "Crack",
+    "severity": "High",
+    "location": "KM 10 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.566630743060536,
+      -0.030956733141410897
+    ]
+  },
+  {
+    "id": "DEF-2042",
+    "date": "2026-04-26",
+    "type": "Crack",
+    "severity": "Critical",
+    "location": "KM 216 - North Line",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.40944332818909,
+      0.09151619751423407
+    ]
+  },
+  {
+    "id": "DEF-2023",
+    "date": "2026-04-25",
+    "type": "Fastener",
+    "severity": "Critical",
+    "location": "KM 85 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.46467400387642,
+      0.08366316428035464
+    ]
+  },
+  {
+    "id": "DEF-2034",
+    "date": "2026-04-25",
+    "type": "Wear",
+    "severity": "Critical",
+    "location": "KM 170 - Central Loop",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.51938920875961,
+      0.03070374811335158
+    ]
+  },
+  {
+    "id": "DEF-2046",
+    "date": "2026-04-25",
+    "type": "Fastener",
+    "severity": "Critical",
+    "location": "KM 140 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "Open",
+    "coordinates": [
+      51.59680503014909,
+      -0.2560077197467616
+    ]
+  },
+  {
+    "id": "DEF-2013",
+    "date": "2026-04-24",
     "type": "Vegetation",
     "severity": "Low",
+    "location": "KM 81 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
     "status": "Open",
-    "location": "KM 25.4",
-    "route": "East Line - Section B",
-    "description": "Overgrown vegetation obstructing signals.",
-    "inspector": "Jane Smith",
-    "coordinates": [51.512, -0.098]
+    "coordinates": [
+      51.58338768457128,
+      -0.14378792803374807
+    ]
   },
   {
-    "id": "DEF-005",
-    "date": "2023-10-19T12:00:00Z",
-    "type": "Geometry",
-    "severity": "High",
+    "id": "DEF-2015",
+    "date": "2026-04-24",
+    "type": "Fastener",
+    "severity": "Low",
+    "location": "KM 241 - South Express",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.52288516103363,
+      0.024719191286285302
+    ]
+  },
+  {
+    "id": "DEF-2027",
+    "date": "2026-04-22",
+    "type": "Wear",
+    "severity": "Low",
+    "location": "KM 73 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.58997035357475,
+      -0.09643003701486624
+    ]
+  },
+  {
+    "id": "DEF-2014",
+    "date": "2026-04-20",
+    "type": "Signal Failure",
+    "severity": "Critical",
+    "location": "KM 217 - East Corridor",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
     "status": "Open",
-    "location": "KM 5.8",
-    "route": "Central Line - Section E",
-    "description": "Severe track misalignment.",
-    "inspector": "David Brown",
-    "coordinates": [51.515, -0.085]
+    "coordinates": [
+      51.4806172206955,
+      -0.2936006448689819
+    ]
+  },
+  {
+    "id": "DEF-2008",
+    "date": "2026-04-19",
+    "type": "Wear",
+    "severity": "High",
+    "location": "KM 236 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.437818408268214,
+      -0.017737613834199806
+    ]
+  },
+  {
+    "id": "DEF-2035",
+    "date": "2026-04-19",
+    "type": "Fastener",
+    "severity": "Medium",
+    "location": "KM 201 - North Line",
+    "description": "Detected anomaly during routine scan. Requires immediate attention at the specified segment.",
+    "status": "In Progress",
+    "coordinates": [
+      51.4035569808123,
+      -0.11360140896437548
+    ]
+  },
+  {
+    "id": "DEF-2036",
+    "date": "2026-04-19",
+    "type": "Signal Failure",
+    "severity": "Medium",
+    "location": "KM 61 - West Branch",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.44635628668507,
+      -0.021800705280744292
+    ]
+  },
+  {
+    "id": "DEF-2016",
+    "date": "2026-04-18",
+    "type": "Fastener",
+    "severity": "Critical",
+    "location": "KM 205 - South Express",
+    "description": "Detected anomaly during routine scan. Requires no further action at the specified segment.",
+    "status": "Resolved",
+    "coordinates": [
+      51.586731729113936,
+      -0.005627771982469776
+    ]
   }
 ]

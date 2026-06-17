@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import SearchFilter from '../components/SearchFilter';
 import InspectionTable from '../components/InspectionTable';
 import Pagination from '../components/Pagination';
@@ -8,19 +8,57 @@ import { Calendar } from 'lucide-react';
 export default function InspectionHistory() {
   const [inspections, setInspections] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 2; // Set to 2 to demonstrate pagination with our dummy data
+  const itemsPerPage = 10;
+  
+  const [searchValue, setSearchValue] = useState('');
+  const [filterValues, setFilterValues] = useState({
+    Status: 'All',
+    Inspector: 'All'
+  });
 
   useEffect(() => {
     setInspections(inspectionsData);
   }, []);
 
+  // Extract unique inspectors dynamically
+  const inspectorOptions = useMemo(() => {
+    const unique = ['All', ...new Set(inspectionsData.map(i => i.inspector))];
+    return unique;
+  }, []);
+
   const filterOptions = [
     { label: 'Status', values: ['All', 'Completed', 'In Progress', 'Scheduled'] },
-    { label: 'Inspector', values: ['All', 'John Doe', 'Jane Smith', 'David Brown'] }
+    { label: 'Inspector', values: inspectorOptions }
   ];
 
+  const handleFilterChange = (key, value) => {
+    setFilterValues(prev => ({ ...prev, [key]: value }));
+    setCurrentPage(1);
+  };
+
+  const handleSearchChange = (value) => {
+    setSearchValue(value);
+    setCurrentPage(1);
+  };
+
+  const filteredInspections = useMemo(() => {
+    return inspections.filter(insp => {
+      const matchesSearch = 
+        insp.id.toLowerCase().includes(searchValue.toLowerCase()) ||
+        insp.route.toLowerCase().includes(searchValue.toLowerCase()) ||
+        insp.inspector.toLowerCase().includes(searchValue.toLowerCase());
+      
+      if (!matchesSearch) return false;
+
+      if (filterValues.Status !== 'All' && insp.status !== filterValues.Status) return false;
+      if (filterValues.Inspector !== 'All' && insp.inspector !== filterValues.Inspector) return false;
+
+      return true;
+    });
+  }, [inspections, searchValue, filterValues]);
+
   const startIndex = (currentPage - 1) * itemsPerPage;
-  const currentInspections = inspections.slice(startIndex, startIndex + itemsPerPage);
+  const currentInspections = filteredInspections.slice(startIndex, startIndex + itemsPerPage);
 
   return (
     <div className="space-y-6">
@@ -32,17 +70,26 @@ export default function InspectionHistory() {
         </button>
       </div>
 
-      <div className="bg-white dark:bg-dark-800 rounded-lg border border-gray-200 dark:border-gray-700 shadow-sm">
+      <div className="bg-white dark:bg-dark-800 rounded-lg border border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden">
         <div className="p-5 border-b border-gray-200 dark:border-gray-700">
-          <SearchFilter placeholder="Search inspections by ID, route, or inspector..." options={filterOptions} />
+          <SearchFilter 
+            placeholder="Search inspections by ID, route, or inspector..." 
+            options={filterOptions} 
+            searchValue={searchValue}
+            onSearchChange={handleSearchChange}
+            filterValues={filterValues}
+            onFilterChange={handleFilterChange}
+          />
         </div>
         <InspectionTable inspections={currentInspections} />
-        <Pagination 
-          currentPage={currentPage}
-          totalItems={inspections.length}
-          itemsPerPage={itemsPerPage}
-          onPageChange={setCurrentPage}
-        />
+        {filteredInspections.length > 0 && (
+          <Pagination 
+            currentPage={currentPage}
+            totalItems={filteredInspections.length}
+            itemsPerPage={itemsPerPage}
+            onPageChange={setCurrentPage}
+          />
+        )}
       </div>
     </div>
   );
